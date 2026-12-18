@@ -1,0 +1,6 @@
+Refer the implementation file and start implementing phase by phase 
+
+one phase at a time and after each phase wait for my approval.
+
+[STRICT]DO NOT HALLUCINATE AND DO THE IMPLEMENTATION WITHIN SCOPE .
+[MANDATORY] DONT GO FOR NEXT PHASE UNTIL I APPROVE

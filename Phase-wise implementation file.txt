@@ -1,0 +1,772 @@
+# CodHub — Complete Product Prompt Master Roadmap 🚀
+
+## PROJECT OBJECTIVE
+
+Build a complete, professional, AI-powered GitHub Code Review dashboard called "CodHub".
+
+Develop the application sequentially through all six phases while maintaining a consistent professional Aqua Green and Mint visual theme.
+
+The application must be modern, responsive, user-friendly and suitable for an enterprise software environment.
+
+# 🎨 GLOBAL DESIGN SYSTEM
+
+Apply the following colour palette consistently throughout all six phases.
+
+- Main Background: #F0FDFA
+- Secondary Background: #E6FFFA
+- Card Background: #FFFFFF
+- Primary Aqua: #2DD4BF
+- Secondary Aqua: #99F6E4
+- Mint Green: #CCFBF1
+- Deep Teal: #0F766E
+- Dark Headings: #134E4A
+- Body Text: #475569
+- Secondary Text: #64748B
+- Borders: #CCFBF1
+- Success: #16A34A
+- Error: #DC2626
+
+Design requirements:
+
+- Professional Inter typography.
+- Clean white cards.
+- Light aqua-green backgrounds.
+- Rounded corners.
+- Subtle shadows.
+- Consistent spacing.
+- Professional icons.
+- Smooth transitions.
+- Accessible colour contrast.
+- Responsive desktop, tablet and mobile layouts.
+
+Avoid dark backgrounds, purple, electric blue, excessive neon effects and distracting animations.
+
+Maintain this design system throughout the entire application.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# PHASE 1: CREATING THE APPLICATION & DESIGN SYSTEM
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## 🎯 Phase Goal
+
+Build the foundation for an AI-powered GitHub code review platform with a premium aqua-green enterprise design.
+
+## 📋 Copy-Paste Prompt for AI Assistant
+
+Build the foundation for an AI-powered code review platform called "CodHub".
+
+Create a professional, modern enterprise dashboard using a light aqua-green and mint colour theme.
+
+Apply the global design system defined above.
+
+Create:
+
+- Professional application layout.
+- Reusable UI components.
+- Consistent typography.
+- White content cards.
+- Light mint backgrounds.
+- Deep teal headings.
+- Aqua-green highlights.
+- Subtle shadows and borders.
+- Responsive layouts.
+
+Create a fresh, clean developer workspace suitable for professional software engineering teams.
+
+Ensure the foundation supports all upcoming development phases.
+
+## 🧪 User-Facing Verification Steps
+
+[ ] Open the application in a browser.
+
+[ ] Verify aqua-green background.
+
+[ ] Verify white content cards.
+
+[ ] Verify mint and teal highlights.
+
+[ ] Verify professional typography.
+
+[ ] Verify consistent spacing and shadows.
+
+[ ] Verify desktop and mobile responsiveness.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# PHASE 2: BUILDING THE STICKY HEADER & NAVIGATION BAR
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## 🎯 Phase Goal
+
+Create a professional navigation bar with application branding, navigation links, GitHub connection status and user information.
+
+## 📋 Copy-Paste Prompt for AI Assistant
+
+Add a professional, modern sticky navigation bar to the CodHub application.
+
+LEFT SECTION:
+
+Display the application logo and brand name:
+
+"CodHub"
+
+Use an aqua-green code review icon with deep teal branding.
+
+CENTER SECTION:
+
+Add the following navigation links:
+
+1. Dashboard (active)
+2. Repository Review
+3. Pull Requests
+4. Review History
+5. API Docs
+
+RIGHT SECTION:
+
+Add a GitHub connection badge displaying:
+
+"GitHub Connected"
+
+Include a small green connection indicator.
+
+Add a circular user avatar displaying:
+
+"AI"
+
+DESIGN REQUIREMENTS:
+
+- White navigation background.
+- Subtle aqua-green bottom border.
+- Soft shadow.
+- Deep teal branding.
+- Aqua-green active navigation highlight.
+- Smooth hover transitions.
+- Sticky navigation while scrolling.
+- Responsive mobile navigation.
+
+Ensure the navigation bar looks professional and consistent with the global design system.
+
+## 🧪 User-Facing Verification Steps
+
+[ ] Verify navigation bar remains fixed while scrolling.
+
+[ ] Verify application logo and branding.
+
+[ ] Verify all five navigation links.
+
+[ ] Verify Dashboard active state.
+
+[ ] Verify GitHub Connected badge.
+
+[ ] Verify green status indicator.
+
+[ ] Verify AI avatar.
+
+[ ] Verify mobile navigation.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# PHASE 3: BUILDING THE DASHBOARD LAYOUT & REVIEW SIDEBAR
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## 🎯 Phase Goal
+
+Create a professional two-column dashboard with repository review controls on the left and analytics information on the right.
+
+## 📋 Copy-Paste Prompt for AI Assistant
+
+Create a responsive two-column dashboard layout.
+
+LEFT SIDEBAR — REPOSITORY ANALYZER
+
+Create a professional white card titled:
+
+"Repository Analyzer"
+
+Include:
+
+- Repository input field with GitHub icon.
+- Placeholder: "owner/repository-name".
+
+Add four pre-selected checkbox options:
+
+1. Code Quality Analysis
+2. Security Vulnerability Review
+3. Performance Optimization Scan
+4. Best Practices Assessment
+
+Add a full-width button labelled:
+
+"Analyze Repository"
+
+BUTTON DESIGN:
+
+- Deep teal background (#0F766E).
+- White text.
+- Aqua-green hover effect.
+- Rounded corners.
+- Smooth transitions.
+
+Below the analyzer card, create a premium upgrade card.
+
+Title:
+
+"Upgrade to Pro"
+
+Description:
+
+"Unlock advanced AI code reviews, deeper security insights and detailed engineering recommendations."
+
+Add an "Explore Pro Plan" button.
+
+RIGHT WORKSPACE — DASHBOARD OVERVIEW
+
+At the top, display three professional metric cards:
+
+1. 1,245 — Reviews Completed
+2. 92% — Average Code Quality
+3. 324 — Active Repositories
+
+Use aqua, mint and teal icons.
+
+Each card should include:
+
+- Large metric value.
+- Descriptive label.
+- Relevant professional icon.
+- Subtle background highlight.
+
+Below the metric cards, reserve space for the AI Code Review Workspace.
+
+RESPONSIVE DESIGN:
+
+- Desktop: Two-column layout.
+- Tablet: Adjust column proportions.
+- Mobile: Stack sidebar and workspace vertically.
+
+Maintain professional spacing, readability and consistent styling.
+
+## 🧪 User-Facing Verification Steps
+
+[ ] Verify two-column dashboard.
+
+[ ] Verify Repository Analyzer card.
+
+[ ] Verify repository input field.
+
+[ ] Verify four pre-selected checkboxes.
+
+[ ] Verify Analyze Repository button.
+
+[ ] Verify Upgrade to Pro card.
+
+[ ] Verify all three metric cards.
+
+[ ] Verify mobile responsiveness.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# PHASE 4: DESIGNING THE AI REVIEW WORKSPACE & LOADING EFFECTS
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## 🎯 Phase Goal
+
+Create a professional AI review workspace with waiting states, loading animations, progress indicators and error handling.
+
+## 📋 Copy-Paste Prompt for AI Assistant
+
+In the right workspace panel, create a large professional card titled:
+
+"AI Code Review Workspace"
+
+DEFAULT WAITING STATE:
+
+Display:
+
+- Professional AI assistant icon.
+- Aqua-green animated circular rings.
+- Subtle radar animation.
+- Helpful instructional text.
+
+Main message:
+
+"Ready to Analyze Your Repository"
+
+Supporting text:
+
+"Enter your GitHub repository and start an intelligent code review covering code quality, security, performance and engineering best practices."
+
+LOADING STATE:
+
+When repository analysis starts, display:
+
+- Aqua-green scanning animation.
+- Animated scanner rings.
+- AI processing indicators.
+- Progress bar.
+- Live status messages.
+
+Use mint backgrounds and deep teal indicators.
+
+ERROR STATE:
+
+When validation or API errors occur:
+
+- Display a soft red error card.
+- Show a helpful error message.
+- Provide a retry action.
+- Apply a subtle shake animation for invalid input.
+
+WORKSPACE REQUIREMENTS:
+
+Ensure sufficient space for:
+
+- AI review reports.
+- Code snippets.
+- Markdown tables.
+- Security findings.
+- Recommendations.
+
+Keep animations subtle and professional.
+
+Avoid dark backgrounds and excessive neon effects.
+
+## 🧪 User-Facing Verification Steps
+
+[ ] Verify AI Code Review Workspace.
+
+[ ] Verify default waiting screen.
+
+[ ] Verify AI illustration.
+
+[ ] Verify aqua-green radar animation.
+
+[ ] Verify instructional text.
+
+[ ] Verify loading animation.
+
+[ ] Verify progress indicator.
+
+[ ] Verify error card.
+
+[ ] Verify report display space.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# PHASE 5: INPUT VALIDATION, WEBHOOK CONNECTION & ERROR HANDLING
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## 🎯 Phase Goal
+
+Connect the dashboard to an AI code review backend through an n8n webhook and implement robust validation and error handling.
+
+## 📋 Copy-Paste Prompt for AI Assistant
+
+Make the CodHub dashboard fully interactive.
+
+INPUT VALIDATION:
+
+When the user clicks Analyze Repository or presses Enter:
+
+If the repository input is empty:
+
+- Highlight the input field with a red border.
+- Display an appropriate validation message.
+- Shake the review workspace card slightly.
+- Prevent API submission.
+
+Validate the repository format:
+
+owner/repository-name
+
+Reject malformed repository names with a helpful message.
+
+ANALYSIS INITIALIZATION:
+
+When a valid repository name is provided:
+
+- Disable the repository input field.
+- Disable the Analyze Repository button.
+- Change button text to "Analyzing..."
+- Start aqua-green loading animation.
+- Display rotating progress updates.
+
+Cycle through these messages every 1.5 seconds:
+
+1. Connecting to GitHub...
+2. Reading repository structure...
+3. Analyzing source code...
+4. Scanning security vulnerabilities...
+5. Reviewing architecture design...
+6. Evaluating performance patterns...
+7. Generating AI recommendations...
+
+WEBHOOK INTEGRATION:
+
+Send a POST request to:
+
+/webhook/github_code_reviewer
+
+Send the repository value inside the request payload.
+
+PAYLOAD EXAMPLE:
+
+{
+  "repository": "owner/repository-name"
+}
+
+Use Fetch API with async/await.
+
+Set the appropriate JSON content-type header.
+
+Implement an appropriate request timeout.
+
+ERROR HANDLING:
+
+Handle:
+
+- Network failures.
+- Server timeouts.
+- Invalid repositories.
+- HTTP errors.
+- Empty responses.
+- Unexpected responses.
+- Invalid JSON responses.
+
+Display user-friendly error cards rather than technical failures.
+
+RESPONSE HANDLING:
+
+Gracefully support:
+
+- Plain text responses.
+- JSON objects.
+- Arrays.
+- Nested response formats.
+
+Extract the actual AI review content without assuming that every response uses the same structure.
+
+USER EXPERIENCE:
+
+- Prevent duplicate submissions.
+- Display clear progress messages.
+- Maintain responsive behaviour.
+- Provide retry functionality.
+- Restore input and button states after processing.
+- Handle unsuccessful responses appropriately.
+
+Do not display a successful review unless the backend returns a valid successful result.
+
+Ensure the aqua-green design remains consistent.
+
+## 🧪 User-Facing Verification Steps
+
+VALIDATION TEST:
+
+[ ] Click Analyze Repository without entering a value.
+
+[ ] Verify red input border.
+
+[ ] Verify validation message.
+
+[ ] Verify workspace shake animation.
+
+[ ] Verify no API request is submitted.
+
+ANALYSIS TEST:
+
+[ ] Enter: microsoft/vscode
+
+[ ] Click Analyze Repository.
+
+[ ] Verify button changes to Analyzing...
+
+[ ] Verify input becomes disabled.
+
+[ ] Verify aqua-green loading animation.
+
+[ ] Verify progress messages update every 1.5 seconds.
+
+WEBHOOK TEST:
+
+[ ] Open browser Developer Tools.
+
+[ ] Navigate to Network tab.
+
+[ ] Submit a repository.
+
+[ ] Verify POST request is sent to /webhook/github_code_reviewer.
+
+[ ] Verify repository value in the request payload.
+
+[ ] Verify response handling.
+
+ERROR HANDLING TEST:
+
+[ ] Test invalid repository.
+
+[ ] Test network failure.
+
+[ ] Test server timeout.
+
+[ ] Test unexpected response.
+
+[ ] Verify user-friendly error cards.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# PHASE 6: AUTOMATIC AI REVIEW FORMATTING & RESULTS DISPLAY
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+## 🎯 Phase Goal
+
+Transform raw AI review responses into professional, readable and structured code review reports.
+
+## 📋 Copy-Paste Prompt for AI Assistant
+
+Create an automatic Markdown formatting engine without using external libraries.
+
+Transform raw Markdown AI review responses into professional HTML output.
+
+Use safe HTML escaping and prevent script injection.
+
+HEADINGS:
+
+Support:
+
+- Main headings.
+- Subheadings.
+- Section headings.
+
+Use deep teal for main headings and aqua-green highlights for subsection headings.
+
+TEXT FORMATTING:
+
+Support:
+
+- Bold text.
+- Italic text.
+- Bullet lists.
+- Numbered lists.
+- Inline code.
+
+CODE BLOCKS:
+
+Create professional code containers using:
+
+- Light mint or grey backgrounds.
+- Monospace typography.
+- Teal code highlights.
+- Horizontal scrolling for long lines.
+- Copy Code functionality.
+
+MARKDOWN TABLES:
+
+Convert Markdown tables into responsive HTML tables.
+
+Apply:
+
+- Deep teal table headers.
+- White header text.
+- Alternating white and light mint rows.
+- Subtle aqua-green borders.
+- Row hover highlights.
+- Responsive horizontal scrolling.
+
+AI REVIEW SECTIONS:
+
+Organise the final report into:
+
+1. AI Executive Summary
+2. Code Quality Review
+3. Security Findings
+4. Performance Recommendations
+5. Architecture Assessment
+6. Best Practices Evaluation
+7. Technical Debt Analysis
+8. Recommended Improvements
+
+Use separate white cards with subtle aqua-green borders.
+
+REVIEW COMPLETION:
+
+When analysis completes successfully:
+
+- Display a green badge labelled "REVIEW COMPLETE".
+- Fade in the final report.
+- Trigger a subtle success animation.
+- Display the repository name.
+- Display review completion status.
+- Re-enable the repository input field.
+- Re-enable the Analyze Repository button.
+
+ADDITIONAL FEATURES:
+
+- Expand and collapse report sections.
+- Copy code snippets.
+- Security severity labels.
+- Clear finding indicators.
+- Professional recommendation tables.
+- Executive summary card.
+
+RESET FUNCTIONALITY:
+
+Allow users to immediately analyse another repository.
+
+Ensure the previous report is cleared or replaced appropriately when a new analysis begins.
+
+Maintain the aqua-green visual identity throughout the complete report.
+
+## 🧪 User-Facing Verification Steps
+
+COMPLETION TEST:
+
+[ ] Verify REVIEW COMPLETE badge.
+
+[ ] Verify success notification.
+
+[ ] Verify repository name.
+
+[ ] Verify final report animation.
+
+[ ] Verify input is re-enabled.
+
+[ ] Verify Analyze Repository button is re-enabled.
+
+FORMATTING TEST:
+
+[ ] Verify headings.
+
+[ ] Verify bold and italic text.
+
+[ ] Verify bullet lists.
+
+[ ] Verify numbered lists.
+
+[ ] Verify code blocks.
+
+[ ] Verify Copy Code.
+
+[ ] Verify Markdown tables.
+
+[ ] Verify all eight report sections.
+
+[ ] Verify security severity labels.
+
+RESET TEST:
+
+[ ] Verify another repository can be entered.
+
+[ ] Verify another analysis can be started.
+
+[ ] Verify previous results are handled correctly.
+
+END-TO-END TEST:
+
+[ ] Enter: facebook/react
+
+[ ] Click Analyze Repository.
+
+[ ] Observe loading animations.
+
+[ ] Wait for backend response.
+
+[ ] Verify AI review report.
+
+[ ] Verify all report sections.
+
+[ ] Verify aqua-green styling throughout.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# 🎨 FINAL SUMMARY OF ARCHITECTURE & TECHNOLOGIES
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FRONTEND CORE:
+
+- HTML5
+- CSS3
+- Modern JavaScript
+- Async/Await
+- Fetch API
+- DOM Manipulation
+- Custom Markdown Parser
+
+DESIGN SYSTEM:
+
+- Professional Aqua Green Theme
+- Mint and Teal Colour Palette
+- White Cards
+- CSS Variables
+- CSS Grid
+- Flexbox
+- Responsive Design
+- Keyframe Animations
+- Professional Typography
+- Accessible Colour Contrast
+
+BACKEND INTEGRATION:
+
+- n8n Webhook
+- POST /webhook/github_code_reviewer
+- JSON Request Payload
+- Async API Communication
+- Error Handling
+- AI Response Processing
+
+AI REVIEW FEATURES:
+
+- Code Quality Analysis
+- Security Vulnerability Detection
+- Performance Analysis
+- Architecture Review
+- Best Practice Validation
+- Technical Debt Identification
+- Pull Request Review Support
+- AI Recommendations Engine
+- Executive Summary Generation
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# 🏁 FINAL PROJECT COMPLETION REQUIREMENTS
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+After completing all six phases, verify the entire application.
+
+1. All six phases must be implemented.
+2. The aqua-green theme must remain consistent throughout.
+3. Navigation must work correctly.
+4. Repository input validation must work.
+5. n8n webhook integration must work.
+6. Loading and error states must work.
+7. AI review reports must render correctly.
+8. Markdown formatting must work.
+9. Users must be able to analyse multiple repositories.
+10. The application must be responsive across desktop, tablet and mobile.
+
+IMPORTANT DEVELOPMENT INSTRUCTIONS:
+
+- Build the phases sequentially.
+- Do not skip any phase.
+- Preserve existing working functionality when adding new features.
+- Reuse existing components wherever possible.
+- Do not introduce unnecessary dependencies.
+- Do not replace real API functionality with mock responses.
+- Keep frontend and backend responsibilities separate.
+- Test each phase before moving to the next.
+- Fix errors before proceeding.
+- Maintain a consistent professional aqua-green visual identity across every screen.
+
+The final application should look and function like a premium enterprise AI-powered GitHub Code Review platform.
+
+END OF COMPLETE SIX-PHASE ROADMAP ✅
